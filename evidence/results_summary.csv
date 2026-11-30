@@ -1,0 +1,8 @@
+method,k,correct_at_k,precision_at_k,correct_at_10,precision_at_10,correct_at_k_on_foot_only,precision_at_k_on_foot_only
+baseline,20,0,0.00,0,0.00,0,0.00
+proposed,20,2,0.10,1,0.10,2,0.10
+baseline_seed17,20,1,0.05,0,0.00,0,0.00
+baseline_seed18,20,2,0.10,1,0.10,0,0.00
+spatial_rule,20,9,0.45,4,0.40,6,0.30
+clip_single_prompt,20,2,0.10,2,0.20,2,0.10
+metadata_plus_clip,20,2,0.10,1,0.10,2,0.10

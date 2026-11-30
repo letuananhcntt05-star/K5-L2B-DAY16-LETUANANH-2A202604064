@@ -1,0 +1,40 @@
+{
+  "pool": "coco-val2017",
+  "pool_size": 5000,
+  "metadata_filter_size": 359,
+  "spatial_rule_candidates": 49,
+  "k": 20,
+  "seed": 16,
+  "extra_seeds": [
+    17,
+    18
+  ],
+  "min_area": 0.005,
+  "scenario": "Một người ở ngay cạnh một chiếc ô tô (đứng, dựa hoặc cúi sát bên ngoài xe).",
+  "prompts": [
+    "a photo of a person standing next to a car",
+    "a person leaning against a car",
+    "a person standing beside a parked car on the street"
+  ],
+  "model": "ViT-B-32",
+  "pretrained": "openai",
+  "device": "cpu",
+  "gpu": null,
+  "python": "3.13.18",
+  "torch": "2.14.1+cpu",
+  "open_clip": "4.2.2",
+  "numpy": "2.4.6",
+  "pillow": "11.3.0",
+  "embed_seconds": 806,
+  "run_date": "2026-11-30",
+  "union_size": 110,
+  "methods": {
+    "baseline": 20,
+    "proposed": 20,
+    "baseline_seed17": 20,
+    "baseline_seed18": 20,
+    "spatial_rule": 20,
+    "clip_single_prompt": 20,
+    "metadata_plus_clip": 20
+  }
+}

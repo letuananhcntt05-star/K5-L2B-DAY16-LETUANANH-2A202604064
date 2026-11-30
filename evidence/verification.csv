@@ -1,0 +1,111 @@
+review_id,sample_id,verified,note,edge_case,selected_by,sheet
+r001,coco-407083,false,người ngồi trong xe,false,baseline_seed17#16 spatial_rule#4,evidence/review_sheets/review_sheet_01.jpg
+r002,coco-105923,false,không có người cạnh xe; xe ở xa trên đường,false,baseline_seed17#10,evidence/review_sheets/review_sheet_01.jpg
+r003,coco-86220,false,người chỉ thấy trong xe (tài xế),false,metadata_plus_clip#13,evidence/review_sheets/review_sheet_01.jpg
+r004,coco-283318,false,không thấy người ở cạnh xe,false,baseline#18 baseline_seed18#5,evidence/review_sheets/review_sheet_01.jpg
+r005,coco-523194,false,không có người và xe,false,proposed#10 clip_single_prompt#4,evidence/review_sheets/review_sheet_01.jpg
+r006,coco-259690,false,xe ở bãi xa phía sau sân bóng,false,baseline_seed17#3,evidence/review_sheets/review_sheet_01.jpg
+r007,coco-289594,false,người đi bộ; xe ở xa,false,metadata_plus_clip#17,evidence/review_sheets/review_sheet_01.jpg
+r008,coco-157928,false,người đứng cách SUV vài mét ở tiền cảnh; ca biên,true,baseline_seed18#1,evidence/review_sheets/review_sheet_01.jpg
+r009,coco-439623,false,không có người,false,proposed#18,evidence/review_sheets/review_sheet_02.jpg
+r010,coco-515025,false,xe ở bãi phía xa sau lưng người,false,baseline#13,evidence/review_sheets/review_sheet_02.jpg
+r011,coco-421455,false,người ở trong xe (phản chiếu gương),false,spatial_rule#6,evidence/review_sheets/review_sheet_02.jpg
+r012,coco-523782,false,không thấy người bên ngoài xe,false,proposed#13,evidence/review_sheets/review_sheet_02.jpg
+r013,coco-181542,false,người đi bộ và xe máy; ô tô bán tải ở phía sau cách vài mét,false,metadata_plus_clip#10,evidence/review_sheets/review_sheet_02.jpg
+r014,coco-278705,true,người trượt ván đứng sát trước ô tô đỗ (khoảng dưới 1 m); ca biên,true,spatial_rule#18,evidence/review_sheets/review_sheet_02.jpg
+r015,coco-228942,false,người ngồi trong xe; ảnh đêm nhòe,false,baseline#4,evidence/review_sheets/review_sheet_02.jpg
+r016,coco-508602,false,chim đậu trên nóc xe; không có người,false,proposed#4 clip_single_prompt#14,evidence/review_sheets/review_sheet_02.jpg
+r017,coco-365642,false,người ngồi trên vỉa hè; xe ở xa,false,metadata_plus_clip#11,evidence/review_sheets/review_sheet_03.jpg
+r018,coco-567640,false,sân bóng; xe ở xa sau hàng rào,false,baseline_seed17#19,evidence/review_sheets/review_sheet_03.jpg
+r019,coco-147740,false,ô tô ở tiền cảnh bị cắt; không xác định được người có sát xe; ca biên,true,spatial_rule#11,evidence/review_sheets/review_sheet_03.jpg
+r020,coco-170545,false,cảnh đêm không có người,false,clip_single_prompt#20,evidence/review_sheets/review_sheet_03.jpg
+r021,coco-142472,true,hai người đứng sát bên ô tô bạc đang đỗ; người nhỏ trong ảnh; ca biên,true,spatial_rule#15,evidence/review_sheets/review_sheet_03.jpg
+r022,coco-342128,false,người cầm vợt; không có ô tô gần,false,baseline#5,evidence/review_sheets/review_sheet_03.jpg
+r023,coco-242411,false,người và xe chỉ lộ một phần ở mép dưới; không rõ quan hệ,false,spatial_rule#1,evidence/review_sheets/review_sheet_03.jpg
+r024,coco-568147,false,đồng hồ đỗ xe; người và xe ở xa,false,metadata_plus_clip#9,evidence/review_sheets/review_sheet_03.jpg
+r025,coco-192607,true,người đứng ngay đầu xe bán tải,false,proposed#20 clip_single_prompt#2,evidence/review_sheets/review_sheet_04.jpg
+r026,coco-169996,true,người đạp xe sát bên hông ô tô đen trên đường,false,spatial_rule#14,evidence/review_sheets/review_sheet_04.jpg
+r027,coco-213255,false,người bán xúc xích; xe ở xa,false,baseline_seed18#15,evidence/review_sheets/review_sheet_04.jpg
+r028,coco-184324,false,phố đông người; xe ở xa,false,baseline#6,evidence/review_sheets/review_sheet_04.jpg
+r029,coco-220732,false,nhìn từ trên xe buýt; không có người cạnh ô tô,false,metadata_plus_clip#20,evidence/review_sheets/review_sheet_04.jpg
+r030,coco-414510,true,người đứng ở cửa xe đang mở (nền giữa),false,spatial_rule#16 metadata_plus_clip#19,evidence/review_sheets/review_sheet_04.jpg
+r031,coco-334555,false,người đứng cách ô tô xanh vài mét về phía trước,false,proposed#9 clip_single_prompt#12 metadata_plus_clip#4,evidence/review_sheets/review_sheet_04.jpg
+r032,coco-167122,false,ô tô ban đêm; không có người,false,metadata_plus_clip#8,evidence/review_sheets/review_sheet_04.jpg
+r033,coco-31118,false,quảng trường đêm; người rất nhỏ và không sát xe,false,baseline_seed17#11,evidence/review_sheets/review_sheet_05.jpg
+r034,coco-466156,false,mèo trên khoang máy; không có người,false,proposed#15 clip_single_prompt#5,evidence/review_sheets/review_sheet_05.jpg
+r035,coco-442456,true,người áo đỏ đứng tựa sát bánh và thân xe bán tải,false,proposed#5 clip_single_prompt#6 metadata_plus_clip#2,evidence/review_sheets/review_sheet_05.jpg
+r036,coco-570688,false,bãi biển; không có ô tô gần người,false,baseline_seed18#18,evidence/review_sheets/review_sheet_05.jpg
+r037,coco-135604,false,sân bóng; không có ô tô,false,baseline#20,evidence/review_sheets/review_sheet_05.jpg
+r038,coco-192716,false,biển STOP; xe ở mép ảnh và không có người cạnh,false,baseline#12,evidence/review_sheets/review_sheet_05.jpg
+r039,coco-156071,false,trường đua rodeo; không có ô tô,false,baseline_seed17#6,evidence/review_sheets/review_sheet_05.jpg
+r040,coco-141597,false,xe van và ô tô đỗ; không có người,false,proposed#11 clip_single_prompt#19,evidence/review_sheets/review_sheet_05.jpg
+r041,coco-333745,false,người đi sát xe buýt (xe buýt không tính là ô tô con),false,proposed#3 clip_single_prompt#3,evidence/review_sheets/review_sheet_06.jpg
+r042,coco-368335,false,ngựa đi giữa hai ô tô; không có người,false,clip_single_prompt#10,evidence/review_sheets/review_sheet_06.jpg
+r043,coco-260470,false,quầy bánh; không có ô tô,false,spatial_rule#17,evidence/review_sheets/review_sheet_06.jpg
+r044,coco-97679,false,ô tô đỗ; người chỉ ngồi trong xe,false,proposed#1 clip_single_prompt#1 metadata_plus_clip#1,evidence/review_sheets/review_sheet_06.jpg
+r045,coco-158548,false,bãi cỏ; xe ở xa,false,baseline_seed18#11,evidence/review_sheets/review_sheet_06.jpg
+r046,coco-343218,false,sân tennis; xe ở sau hàng rào,false,baseline_seed17#14,evidence/review_sheets/review_sheet_06.jpg
+r047,coco-287291,false,người đi bộ cách ô tô vài mét,false,metadata_plus_clip#12,evidence/review_sheets/review_sheet_06.jpg
+r048,coco-361142,false,phố có xe; không thấy người cạnh xe,false,baseline#7,evidence/review_sheets/review_sheet_06.jpg
+r049,coco-391290,false,sân cỏ; xe ở xa,false,baseline_seed18#12,evidence/review_sheets/review_sheet_07.jpg
+r050,coco-361506,false,trượt ván ban đêm; xe ở xa,false,proposed#17 baseline_seed18#4 metadata_plus_clip#7,evidence/review_sheets/review_sheet_07.jpg
+r051,coco-394510,false,em bé trên vỉa hè cách ô tô đỗ khoảng 1-2 m; ca biên,true,baseline_seed18#8 metadata_plus_clip#18,evidence/review_sheets/review_sheet_07.jpg
+r052,coco-144333,false,người đạp xe trên vỉa hè; ô tô ở lòng đường phía sau,false,metadata_plus_clip#16,evidence/review_sheets/review_sheet_07.jpg
+r053,coco-17207,false,xe buýt và xe van; không có người cạnh,false,baseline#15,evidence/review_sheets/review_sheet_07.jpg
+r054,coco-231508,false,sân bóng chày; xe ở bãi xa,false,baseline_seed17#5,evidence/review_sheets/review_sheet_07.jpg
+r055,coco-58539,false,ống kính tele nén khoảng cách; không xác định người có sát xe; ca biên,true,spatial_rule#3,evidence/review_sheets/review_sheet_07.jpg
+r056,coco-226417,false,ngã tư; người đi xe máy; ô tô ở xa,false,baseline_seed17#9,evidence/review_sheets/review_sheet_07.jpg
+r057,coco-301376,false,người đạp xe nhỏ ở xa; không rõ sát xe,false,baseline_seed17#4,evidence/review_sheets/review_sheet_08.jpg
+r058,coco-375493,false,ban đêm cạnh trụ cứu hỏa; không có ô tô,false,proposed#6 clip_single_prompt#8,evidence/review_sheets/review_sheet_08.jpg
+r059,coco-297578,false,người châm thuốc; không có ô tô,false,baseline#1,evidence/review_sheets/review_sheet_08.jpg
+r060,coco-397351,false,người bán hàng đứng sau quầy; xe tải trắng ở phía sau,false,spatial_rule#13,evidence/review_sheets/review_sheet_08.jpg
+r061,coco-55150,true,hai em bé ngồi trên xe đẩy hành lý kẹp giữa hai ô tô đỗ,false,spatial_rule#10,evidence/review_sheets/review_sheet_08.jpg
+r062,coco-260925,false,mèo trên nắp capo; không có người,false,proposed#8 metadata_plus_clip#3,evidence/review_sheets/review_sheet_08.jpg
+r063,coco-392722,false,người đứng cạnh xe buýt hai tầng (không tính là ô tô con),false,baseline#3,evidence/review_sheets/review_sheet_08.jpg
+r064,coco-67213,true,người đứng sát bên hông ô tô ở bãi xe sau bể bơi,false,spatial_rule#7,evidence/review_sheets/review_sheet_08.jpg
+r065,coco-549738,false,diều trên trời; không có ô tô,false,baseline_seed17#8 baseline_seed18#3,evidence/review_sheets/review_sheet_09.jpg
+r066,coco-212573,false,hai người trên vỉa hè mưa; ô tô dưới lòng đường cách vài mét,false,proposed#14 clip_single_prompt#7 metadata_plus_clip#5,evidence/review_sheets/review_sheet_09.jpg
+r067,coco-171382,true,người đi bộ qua đường ngay sát đầu taxi vàng (khoảng 1 m); ca biên,true,spatial_rule#5,evidence/review_sheets/review_sheet_09.jpg
+r068,coco-263594,false,ô tô đỗ; chỉ có chim; không có người,false,proposed#7,evidence/review_sheets/review_sheet_09.jpg
+r069,coco-334309,false,người ăn bánh; ô tô ở xa,false,baseline_seed17#20,evidence/review_sheets/review_sheet_09.jpg
+r070,coco-511999,false,tàu hỏa và sân ga; ô tô ở xa,false,baseline_seed18#9,evidence/review_sheets/review_sheet_09.jpg
+r071,coco-210273,false,dòng xe nhìn từ cao; người rất nhỏ,false,baseline#11,evidence/review_sheets/review_sheet_09.jpg
+r072,coco-100624,false,người gọi điện trên phố đêm; không có ô tô gần,false,spatial_rule#8,evidence/review_sheets/review_sheet_09.jpg
+r073,coco-193717,false,trụ cứu hỏa; người đi bộ cách xa ô tô,false,baseline_seed18#6,evidence/review_sheets/review_sheet_10.jpg
+r074,coco-553669,false,người ngồi ghế công viên; ô tô ở xa sau hàng rào,false,baseline#19,evidence/review_sheets/review_sheet_10.jpg
+r075,coco-432898,false,bãi thả diều; xe ở xa,false,baseline_seed17#7,evidence/review_sheets/review_sheet_10.jpg
+r076,coco-517069,false,người ngồi chờ xe buýt; ô tô ở xa,false,metadata_plus_clip#15,evidence/review_sheets/review_sheet_10.jpg
+r077,coco-172330,false,mèo giữa các ô tô đỗ; không có người,false,proposed#2 clip_single_prompt#11,evidence/review_sheets/review_sheet_10.jpg
+r078,coco-273420,false,trong nhà; không có ô tô,false,baseline_seed17#17,evidence/review_sheets/review_sheet_10.jpg
+r079,coco-200961,false,bãi cỏ; xe ở xa,false,baseline_seed17#12,evidence/review_sheets/review_sheet_10.jpg
+r080,coco-181816,false,tượng (không phải người thật) ngồi ghế; ô tô ở phía sau,false,baseline#14,evidence/review_sheets/review_sheet_10.jpg
+r081,coco-44590,false,nhóm mô tô bên đường; ô tô ở mép xa,false,spatial_rule#12,evidence/review_sheets/review_sheet_11.jpg
+r082,coco-165039,false,xe buýt và taxi; không có người sát xe,false,baseline_seed18#16,evidence/review_sheets/review_sheet_11.jpg
+r083,coco-7088,false,em bé cầm ô; ô tô ở xa phía sau,false,baseline#8,evidence/review_sheets/review_sheet_11.jpg
+r084,coco-165681,false,bãi xe máy; không có ô tô gần người,false,baseline_seed18#7,evidence/review_sheets/review_sheet_11.jpg
+r085,coco-341921,false,sân chơi; xe ở xa,false,baseline_seed17#2,evidence/review_sheets/review_sheet_11.jpg
+r086,coco-396200,false,trượt ván; xe đỗ ở xa phía sau,false,baseline_seed18#10,evidence/review_sheets/review_sheet_11.jpg
+r087,coco-423617,false,dòng xe nhìn từ cao; không có người cạnh ô tô,false,baseline_seed17#1,evidence/review_sheets/review_sheet_11.jpg
+r088,coco-336658,false,bến xe ban đêm; không có người cạnh ô tô,false,baseline#9,evidence/review_sheets/review_sheet_11.jpg
+r089,coco-520009,false,tòa nhà; người đi bộ xa ô tô,false,baseline_seed17#18,evidence/review_sheets/review_sheet_12.jpg
+r090,coco-545100,false,người chụp ảnh trên ban công; ô tô ở xa,false,baseline#10,evidence/review_sheets/review_sheet_12.jpg
+r091,coco-119911,false,trượt ván giữa ngã ba; ô tô ở xa,false,baseline_seed18#19,evidence/review_sheets/review_sheet_12.jpg
+r092,coco-206487,true,người đi mô tô dừng sát giữa ô tô con và xe jeep; ca biên,true,baseline_seed17#15 baseline_seed18#17,evidence/review_sheets/review_sheet_12.jpg
+r093,coco-277005,false,nhà ga; người đi bộ cách xa ô tô,false,baseline_seed18#20,evidence/review_sheets/review_sheet_12.jpg
+r094,coco-315187,false,phố có xe buýt; không có người cạnh ô tô,false,baseline_seed17#13,evidence/review_sheets/review_sheet_12.jpg
+r095,coco-441468,false,vạch qua đường và trụ cứu hỏa; không có người cạnh xe,false,proposed#16 metadata_plus_clip#6,evidence/review_sheets/review_sheet_12.jpg
+r096,coco-23272,false,mèo trên nắp capo; không có người,false,proposed#12 clip_single_prompt#9,evidence/review_sheets/review_sheet_12.jpg
+r097,coco-212895,false,hươu cao cổ; không có người và ô tô,false,clip_single_prompt#18,evidence/review_sheets/review_sheet_13.jpg
+r098,coco-122166,true,người đạp xe song song sát bên xe van nhỏ trên đường; ca biên,true,baseline_seed18#2 spatial_rule#20,evidence/review_sheets/review_sheet_13.jpg
+r099,coco-258793,false,đường phố hoàng hôn; không có người,false,baseline#17,evidence/review_sheets/review_sheet_13.jpg
+r100,coco-134689,false,hươu cao cổ; không có người và ô tô,false,clip_single_prompt#15,evidence/review_sheets/review_sheet_13.jpg
+r101,coco-245320,false,trượt ván ở bể trượt; không có ô tô,false,baseline#16 baseline_seed18#13,evidence/review_sheets/review_sheet_13.jpg
+r102,coco-139099,false,chợ; người trên xe tay ga; không có ô tô sát người,false,spatial_rule#9,evidence/review_sheets/review_sheet_13.jpg
+r103,coco-389532,false,bóng người trên mái; không có ô tô,false,clip_single_prompt#17,evidence/review_sheets/review_sheet_13.jpg
+r104,coco-380706,false,người đi xe máy ở góc phố; ô tô ở xa,false,baseline#2,evidence/review_sheets/review_sheet_13.jpg
+r105,coco-10363,false,mèo trên nắp capo trong gara; không có người,false,proposed#19 clip_single_prompt#13,evidence/review_sheets/review_sheet_14.jpg
+r106,coco-336232,false,người đi xe máy giữa dòng xe; ô tô gần nhất cách vài mét,false,spatial_rule#19,evidence/review_sheets/review_sheet_14.jpg
+r107,coco-369812,false,đường phố; không có người cạnh ô tô,false,baseline_seed18#14,evidence/review_sheets/review_sheet_14.jpg
+r108,coco-495146,true,hai người đứng sát bên ô tô hatchback và một người sát xe bán tải ở bến thuyền,false,spatial_rule#2,evidence/review_sheets/review_sheet_14.jpg
+r109,coco-365207,false,chó trong xe nhìn qua gương; không có người,false,clip_single_prompt#16,evidence/review_sheets/review_sheet_14.jpg
+r110,coco-292997,false,đường tuyết; người đứng xa các ô tô,false,metadata_plus_clip#14,evidence/review_sheets/review_sheet_14.jpg

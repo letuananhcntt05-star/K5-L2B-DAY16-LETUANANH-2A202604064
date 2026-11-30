@@ -1,0 +1,22 @@
+{
+  "schema": "day16-codex-v1",
+  "group_id": "TODO-MA-NHOM",
+  "track": "B",
+  "status": "completed",
+  "protocol": {
+    "pool": "coco-val2017 (5.000 ảnh)",
+    "evaluation_unit": "image",
+    "baseline": {
+      "name": "Lọc metadata: ảnh có nhãn person và car, xếp ngẫu nhiên",
+      "seed": 16
+    },
+    "proposed": {
+      "name": "Tìm theo mô tả bằng CLIP ViT-B-32 (OpenAI), trung bình 3 câu mô tả",
+      "seed": null
+    },
+    "split_rule": "Chốt kho 5.000 ảnh COCO val2017 trước khi tìm; không huấn luyện, không có tập train/dev; câu mô tả, K và quy tắc chốt trước khi xem kết quả.",
+    "verification_rule": "Xem từng ảnh theo mã mù (không biết cách nào chọn). Đúng khi có ít nhất một người thật ở bên ngoài một ô tô con (sedan, SUV, bán tải, van nhỏ, taxi), chạm hoặc cách xe khoảng dưới 1 m và cùng mặt đất; không giới hạn tư thế (đứng, đi, ngồi, đi xe đạp/xe máy), báo thêm kết quả theo quy tắc chặt chỉ tính người đi bộ/đứng/dựa/cúi. Không tính người ngồi trong xe, xe buýt, xe tải lớn, tàu, tượng; khoảng cách không xác định được thì ghi false.",
+    "k": 20,
+    "scenario": "Một người ở ngay cạnh một chiếc ô tô (đứng, dựa hoặc cúi sát bên ngoài xe)."
+  }
+}
