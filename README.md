@@ -1,6 +1,6 @@
 # Day 16 · Đề B · Tìm "người ở cạnh ô tô" từ mô tả
 
-> ⚠️ **TODO trước khi nộp:** điền mã nhóm vào `submission.json` và kết quả lượt kiểm 2 ở mục *Đối chứng và kết quả*. Tìm chữ `TODO` trong file này.
+> ⚠️ **TODO trước khi nộp:** điền kết quả lượt kiểm 2 ở mục *Đối chứng và kết quả* (tìm chữ `TODO`), rồi xóa dòng cảnh báo này.
 
 **Tóm tắt.** Trên cùng kho 5.000 ảnh COCO val2017 và cùng K = 20:
 
